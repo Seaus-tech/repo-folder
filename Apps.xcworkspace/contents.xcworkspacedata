@@ -2,10 +2,10 @@
 <Workspace
    version = "1.0">
    <FileRef
-      location = "group:GeoDashCore/GeoDashMods/GeoDashMods.xcodeproj">
+      location = "group:TicTacToe/TicTacToe/TicTacToe.xcodeproj">
    </FileRef>
    <FileRef
-      location = "group:TicTacToe/TicTacToe/TicTacToe.xcodeproj">
+      location = "group:GeoDashCore/GeoDashMods/GeoDashMods.xcodeproj">
    </FileRef>
    <FileRef
       location = "group:SeausAI/SeausAI/SeausAI.xcodeproj">
